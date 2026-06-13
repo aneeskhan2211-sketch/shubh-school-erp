@@ -1,0 +1,25 @@
+{
+  "overview": "Shubh School ERP is a school management system with students, staff, fees, attendance, exams, sessions, and settings. It features a dark theme, freemium model with free and paid features, and fully working CRUD operations.",
+  "features": [
+    "Student management with CRUD",
+    "Staff management with CRUD",
+    "Fee tracking and management",
+    "Attendance marking and viewing",
+    "Exam scheduling and results",
+    "Session management",
+    "School settings",
+    "Dark theme with Navy, Emerald, Ruby colors",
+    "Freemium model with free and paid features",
+    "Paid feature visibility with upgrade redirect"
+  ],
+  "category": "education-erp",
+  "tags": [
+    "school",
+    "erp",
+    "education",
+    "management",
+    "dark-theme",
+    "freemium"
+  ],
+  "last_updated": "2026-06-12T21:34:27.702Z"
+}
